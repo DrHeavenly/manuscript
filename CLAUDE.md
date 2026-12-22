@@ -26,4 +26,3 @@ say so in your summary.
 ## Definition of done (per task)
 - No console errors; save/load survives refresh; numbers format correctly
   past 1e15; summarize what you changed and any decisions you made.
-- Do not commit until Finny approves.
